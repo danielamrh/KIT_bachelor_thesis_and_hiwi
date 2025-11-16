@@ -69,4 +69,4 @@ practical (hardware integration, debugging real-world sensor noise). This role s
 in building autonomous systems that must run on real hardware.
 
 Project Repository: 
-(Note: This repository contains proprietary code. This README serves as a technical overview of the project, my role, and the skills applied, as the work was completed for the Karlsruhe Institute of Technology.)
+(Note: This repository contains no proprietary code. This README serves as a technical overview of the project, my role, and the skills applied, as the work was completed for the Karlsruhe Institute of Technology.)
