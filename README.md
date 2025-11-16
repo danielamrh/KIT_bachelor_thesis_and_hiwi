@@ -67,3 +67,6 @@ dynamic obstacles, and correctly identify and approach task-specific "interfaces
 For me, this project was a comprehensive, hands-on deep-dive into the ROS ecosystem. I learned the complete workflow of robotic software development: from the theoretical (kinematics, motion planning) to the 
 practical (hardware integration, debugging real-world sensor noise). This role solidified my skills in ROS, Python, and motion planning, and provided me with a fundamental understanding of the challenges 
 in building autonomous systems that must run on real hardware.
+
+Project Repository: 
+(Note: This repository contains proprietary code. This README serves as a technical overview of the project, my role, and the skills applied, as the work was completed for the Karlsruhe Institute of Technology.)
